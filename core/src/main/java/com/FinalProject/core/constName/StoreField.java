@@ -36,9 +36,10 @@ public class StoreField {
     public static class OrderFields {
         public static final String USER_ID = "user_id";
         public static final String TOTAL_PRICE = "total_price";
-        public static final String IS_PAID = "is_paid";
-        public static final String TICKET_ITEMS = "ticket_items";
+        public static final String PAYMENT_STATUS = "payment_status";
+        public static final String TICKETS_LIST = "tickets_list";
         public static final String PAYMENT_METHOD = "payment_method";
+        public static final String QR_CODE = "qr_code";
     }
 
 }

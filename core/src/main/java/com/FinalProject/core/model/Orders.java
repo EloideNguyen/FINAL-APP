@@ -9,15 +9,22 @@ public class Orders {
     private int total_price;
     private boolean payment_status;
     private List<TicketItem> tickets_list;
+    private String payment_method;
     private String qr_code;
 
     public Orders() {} // default constructor
 
-    public Orders(String user_id, int total_price, boolean payment_status, List<TicketItem> tickets_list, String qr_code) {
+    public Orders(String user_id,
+                  int total_price,
+                  boolean payment_status,
+                  List<TicketItem> tickets_list,
+                  String payment_method,
+                  String qr_code) {
         this.user_id = user_id;
         this.total_price = total_price;
         this.payment_status = payment_status;
         this.tickets_list = tickets_list;
+        this.payment_method = payment_method;
         this.qr_code = qr_code;
     }
 
@@ -53,6 +60,14 @@ public class Orders {
         this.tickets_list = tickets_list;
     }
 
+    public String getPayment_method() {
+        return payment_method;
+    }
+
+    public void setPayment_method(String payment_method) {
+        this.payment_method = payment_method;
+    }
+
     public String getQr_code() {
         return qr_code;
     }
@@ -76,6 +91,7 @@ public class Orders {
             map.put("tickets_list", ticketsMapList);
         }
 
+        map.put("payment_method", payment_method);
         map.put("qr_code", qr_code);
         return map;
     }
